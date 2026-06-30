@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hediye</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#ffb6c1;
+}
+
+#ilk{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+h1{
+    color:white;
+    font-size:34px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:18px 40px;
+    font-size:22px;
+    border:none;
+    border-radius:15px;
+    background:#ff1493;
+    color:white;
+    cursor:pointer;
+}
+
+#saka{
+    display:none;
+    width:100%;
+    height:100vh;
+    background:black;
+}
+
+#saka img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+</style>
+</head>
+<body>
+
+<div id="ilk">
+    <h1>💖 Dünyanın En Güzel Ablasına Hediye 💖</h1>
+    <button onclick="ac()">Devam Et</button>
+</div>
+
+<div id="saka">
+    <img src="komik.jpg" alt="">
+    <audio id="ses" src="ses.mp3"></audio>
+</div>
+
+<script>
+function ac(){
+    document.getElementById("ilk").style.display="none";
+    document.getElementById("saka").style.display="block";
+    document.getElementById("ses").play();
+}
+</script>
+
+</body>
+</html>
